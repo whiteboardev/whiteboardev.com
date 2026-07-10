@@ -20,7 +20,7 @@
   "kv_namespaces": [
     {
       "binding": "VINEXT_KV_CACHE",
-      "id": "<your-kv-namespace-id>"
+      "id": "268450f1d1ac4e1796bbdfc6aa416a1b"
     }
   ]
 }
